@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Misc
+*.log
+
+# Optional: if using pnpm or yarn lock, keep one
+# Remove the one you don't use
+# yarn.lock
+# pnpm-lock.yaml
+# Keep package-lock.json for npm
